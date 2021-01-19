@@ -1,5 +1,3 @@
-# [UMP project](https://app.creately.com/diagram/SZ02242WWJK)
-<img src="https://embed.creately.com/SZ02242WWJK?token=MS4Ro7BBDDonLON9&type=svg">
+# [UMP project](https://mega.nz/file/4HY2CB5Q#1MAqP9jzqi66hSCt7XvEZCVWO97vjiDHjcEeQDkBZFw)
 
-# [Router command structure](https://app.creately.com/diagram/HZRnKX1OYDZ/edit)
-<img src="https://embed.creately.com/HA6YkVomQxj?token=97TcmOFA2UcvzncZ&type=svg">
+# [Router syntax help](https://mega.nz/file/tLZS0TBQ#LHcGEKqq_ymnYNfR_HyBtfZs5Z5Qt029O96btiomZWk)
