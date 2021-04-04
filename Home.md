@@ -1,5 +1,17 @@
-# [UML project](https://mega.nz/file/4HY2CB5Q#1MAqP9jzqi66hSCt7XvEZCVWO97vjiDHjcEeQDkBZFw)
+# Original purpose
 
-# [Router syntax help](https://mega.nz/file/tLZS0TBQ#LHcGEKqq_ymnYNfR_HyBtfZs5Z5Qt029O96btiomZWk)
+Project Simulation has been written as a project for programming classes. If you are interested in how the application was developed, look at [UML](https://github.com/thekristopl/Project-Simulation/raw/master/gitresources/project-simulation-uml.pdf).
 
-# [Final JAR file](https://mega.nz/file/pG4EDI4B#-muEGRKAlaS8GFqESDCTc4xgnzUTGwD4ehLfo8_zmSc)
+# Syntax
+
+There are many options, including:
+
+* set - for defining network address,  routing and so on
+* interface – to define atributes of interfaces
+* show – to show configuration
+
+To check full syntax, see [there](https://github.com/thekristopl/Project-Simulation/raw/master/gitresources/syntax.pdf).
+
+# Launching
+
+To run program, download `.jar` archive (Java app) from [there](https://github.com/thekristopl/Project-Simulation/raw/master/gitresources/Project-Simulation.jar).
